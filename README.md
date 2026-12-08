@@ -4,6 +4,8 @@ A small front-end project built with **React, TypeScript and Vite**. It shows th
 dashboard I built as the front-end developer on a university capstone team. This version was written
 from scratch with **invented data**. It contains no code, data or client information from that project.
 
+![Dispatch dashboard screenshot](screenshot.png)
+
 ## Features
 
 - **Filter-consistent dashboard.** Search (job, client, driver, route and status), a status filter and a date range.
